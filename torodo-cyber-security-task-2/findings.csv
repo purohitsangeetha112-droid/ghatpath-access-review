@@ -1,0 +1,10 @@
+finding_id,finding_type,rule_ref,system,account,person_id,evidence,severity,action
+F-001,LEAVER_ENABLED,AR-1,directory,aarti.deshpande,GCL-0181,"Leaver, exit 14 Nov 2026; directory enabled = TRUE.",High,Disable within 1 working day.
+F-002,LEAVER_ENABLED,AR-1,vpn,aarti.deshpande,GCL-0181,"Leaver, exit 14 Nov 2026; VPN enabled = yes, group staff.",High,Disable within 1 working day.
+F-003,POST_EXIT_ACTIVITY,AR-2,directory,aarti.deshpande,GCL-0181,"Exit 14 Nov 2026; directory last_logon_utc 2026-11-21T16:41:07Z = 22:11 IST 21 Nov 2026, after exit.",Critical,"Escalate to the security lead today as a possible incident. Disable all of the person's accounts. Keep all logs. Do not contact the former employee."
+F-004,POST_EXIT_ACTIVITY,AR-2,vpn,aarti.deshpande,GCL-0181,"Exit 14 Nov 2026; VPN sessions VS100227 start 2026-11-14T19:05:33Z = 00:35 IST 15 Nov (389551210 bytes out) and VS100247 start 2026-11-21T16:40:12Z = 22:10 IST 21 Nov (612904335 bytes out), after exit.",Critical,"Escalate to the security lead today as a possible incident. Disable all of the person's accounts. Keep all logs. Do not contact the former employee."
+F-005,LEAVER_ENABLED,AR-1,directory,harshad.shaikh,GCL-0182,"Leaver, exit 16 Oct 2026; directory enabled = TRUE.",High,Disable within 1 working day.
+F-006,LEAVER_ENABLED,AR-1,vpn,harshad.shaikh,GCL-0182,"Leaver, exit 16 Oct 2026; VPN enabled = yes, group staff.",High,Disable within 1 working day.
+F-007,LEAVER_ENABLED,AR-1,vpn,madhuri.gavade,GCL-0037,"Leaver, exit 30 Sep 2026; directory disabled but VPN enabled = yes, group admin.",High,Disable within 1 working day.
+F-008,CONTRACTOR_EXPIRED,AR-3,directory,ext.seema.pujari,CTR-04,"Contractor CTR-04, access_end 31 Oct 2026, expired before review date; directory enabled = TRUE.",High,Disable within 1 working day and tell the sponsor.
+F-009,CONTRACTOR_EXPIRED,AR-3,vpn,ext.kailas.sawant,CTR-12,"Contractor CTR-12, access_end 15 Nov 2026; VPN enabled = yes, group vendor.",High,Disable within 1 working day and tell the sponsor.
